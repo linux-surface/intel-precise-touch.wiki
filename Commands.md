@@ -4,8 +4,8 @@ command code, and 320 bytes of payload.
 
 ```C
 struct ipts_command {
-    u32 code;
-    u8 data[320];
+	u32 code;
+	u8 data[320];
 };
 ```
 
