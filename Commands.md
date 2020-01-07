@@ -1,7 +1,6 @@
 Commands are [[events|Events]] that get sent from the host to the ME,
 requesting an action or a response from it. They will consist of the 4 byte
-command code, and 320 bytes of data that is sent, describing the payload of
-the command.
+command code, and 320 bytes of payload.
 
 ```C
 struct ipts_command {
