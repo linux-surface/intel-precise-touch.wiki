@@ -3,7 +3,7 @@ They are represented as an unsigned 32-bit integer.
 
 Depending on the event, the message will additionally contain more data,
 depending on whether the message is a [[command|Commands]] or a
-[[response||Responses]].
+[[response|Responses]].
 
 The following IPTS events are currently known:
 
